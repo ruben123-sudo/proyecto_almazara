@@ -1,0 +1,56 @@
+$negro: #262626;
+$blanco: #FFF;
+$naranja: #ce8e2f;
+$verde: #6ccf33;
+$verde2: #0b9c0b;
+$verde3: #448d36;
+$verde4: #285020;
+
+
+$azul: #2906a7;
+
+
+//Colores
+$primary: $verde2;
+$secondary: $verde3;
+$warning: $verde4;
+$white: $blanco;
+$dark: $negro;
+
+
+//TIpografia
+$fuentes-headings: 'Outfit', sans-serif;
+$fuentes-textos: 'Outfit', sans-serif;
+
+$headings-font-family: $fuentes-headings;
+$font-family-base: $fuentes-textos;
+
+$headings-font-weight: 900;
+
+$h1-font-size: 4.4rem;               
+$h2-font-size: 3.6rem;               
+$h3-font-size: 2.6rem;
+
+$headings-color: $verde2;
+$btn-font-weight: 900;
+$btn-border-radius: 0;
+
+//link
+$link-color: white;
+$link-hover-color: $white;
+$link-decoration: none;
+
+//Card
+$card-border-radius: 0;
+$card-border-width: 0;
+
+// inputs
+$input-border-radius: 1rem;
+$input-border-color:  $dark;
+
+.fw-black{
+    font-weight: 900;
+}
+
+// Importar Bootstrap
+@import '../../node_modules/bootstrap/scss/bootstrap.scss';

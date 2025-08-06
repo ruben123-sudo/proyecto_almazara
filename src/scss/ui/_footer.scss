@@ -1,0 +1,32 @@
+@use '../custom' as *;
+@use '../base/mixins' as m;
+
+.contenedor{
+    margin: 2rem 8rem;
+    @include media-breakpoint-up(md){
+        margin: 0;
+    }
+}
+.cont2{
+    margin: 0 9rem;
+    @include media-breakpoint-up(md){
+        margin: 0;
+    }
+}
+.telefono {
+    display: flex;
+    align-items: center;
+}
+
+.telefono::before {
+    content: '';
+    width: 2rem;
+    height: 2rem;
+    background-image: url(../img/telefono.svg);
+    background-repeat: no-repeat;
+    background-size: contain; 
+    margin-right: 1rem; 
+}
+.redes{
+    margin: 0 .5rem;
+}

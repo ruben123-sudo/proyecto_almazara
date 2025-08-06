@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almazara Baeza</title>
+    <link rel="icon" type="image/png" href="build/img/aceite-favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="build/css/app.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> 
+</head>
+<header class="header fixed-top position-relative">
+    <video autoplay loop muted playsinline class="video-fondo1">
+        <source src="build/img/almazara.mp4" type="video/mp4">
+        Tu navegador no soporta videos.
+    </video>
+
+    <div class="row justify-content-center align-items-center justify-content-md-around fondoCabecera1 position-relative">
+        <div class="col-6 col-md-2 contenedorLogo" data-aos="flip-right">
+            <a href="index.html" class="d-flex align-items-center justify-content-center logoHover">
+                <img class="img-fluid" src="build/img/Almazara_Baeza.svg" alt="imagen logo">
+                <h1 class="display-2 fw-bold text-white fs-4">Almazara <span class="text-primary">Baeza</span></h1>
+            </a>
+        </div>
+
+        <div class="col-4 text-end d-md-none">
+            <button class="btn btn-verde" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+                <img src="build/img/list.svg" alt="imagen menu">
+            </button>
+        </div>
+
+        <nav class="col-md-4 navegacion d-flex flex-column align-items-center mt-5 mt-md-0 flex-md-row justify-content-md-end pb-5 pb-md-0 d-none d-md-flex">
+            <a class="d-block px-3 py-2 fs-6 fw-bold text-uppercase" href="index.html">Inicio</a>
+
+            <div class="dropdown">
+                <a class="d-block px-3 py-2 fs-6 fw-bold text-uppercase dropdown-toggle" href="#" role="button" id="dropdownNosotros" data-bs-toggle="dropdown" aria-expanded="false">
+                    Nosotros
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="dropdownNosotros">
+                    <li><a class="dropdown-item" href="nosotros.html">¿Quiénes somos?</a></li>
+                    <li><a class="dropdown-item" href="mapa.html">Dónde nos encontramos</a></li>
+                    <li><a class="dropdown-item" href="video.html">Cómo fabricamos nuestro aceite</a></li>
+                </ul>
+            </div>
+
+            <a class="d-block px-3 py-2 fs-6 fw-bold text-uppercase" href="blog.html">Instalaciones</a>
+            <a class="d-block px-2 text-center py-2 fs-6 fw-bold text-uppercase" href="tienda.html">Tienda</a>
+        </nav>
+    </div>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title text-primary" id="offcanvasMenuLabel">Menú</h5>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <a class="d-block px-2 py-2 fs-6 fw-bold text-uppercase text-primary" href="index.html">Inicio</a>
+
+            <button class="d-block px-2 py-2 fs-6 fw-bold text-uppercase text-primary border-0 bg-transparent w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#submenuNosotros" aria-expanded="false" aria-controls="submenuNosotros">
+                Nosotros ▼
+            </button>
+            <a class="d-block px-3 py-2 fs-6 text-primary" href="nosotros.html">¿Quiénes Somos?</a>
+            <a class="d-block px-3 py-2 fs-6 text-primary" href="mapa.html">Dónde nos encontramos</a>
+            <a class="d-block px-3 py-2 fs-6 text-primary" href="video.html">Cómo fabricamos nuestro aceite</a>
+
+            <a class="d-block px-2 py-2 fs-6 fw-bold text-uppercase text-primary" href="blog.html">Instalaciones</a>
+            <a class="d-block px-2 py-2 fs-6 fw-bold text-uppercase text-primary" href="tienda.html">Tienda</a>
+        </div>
+    </div>
+</header>
+<body>
+    <section class="seccion">
+        <div class="w-100">
+                <div id="indicadores" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                    <button class="active" type="button" data-bs-target="#indicadores" data-bs-slide-to="0"></button>
+                    <button type="button" data-bs-target="#indicadores" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#indicadores" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#indicadores" data-bs-slide-to="3"></button>
+                    <button type="button" data-bs-target="#indicadores" data-bs-slide-to="4"></button>
+                    
+
+
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <picture>
+                            <source srcset="build/img/entrada_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/entrada_mediana.avif" media="(max-width: 1200px)">
+                            <img class="d-block w-100" src="build/img/entrada.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class="carousel-item ">
+                        <picture>
+                            <source srcset="build/img/tractores_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/tractores_mediana.avif" media="(max-width: 1200px)">
+                            <img class="d-block w-100" src="build/img/tractores.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class=" carousel-item ">
+                        <picture>
+                            <source srcset="build/img/Cabina_arriba_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/Cabina_arriba_mediana.avif" media="(max-width: 1200px)">
+                            <img class="d-block w-100" src="build/img/Cabina_arriba.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class=" carousel-item ">
+                        <picture>
+                            <source srcset="build/img/Maquinaria_cintas_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/Maquinaria_cintas_mediana.avif" media="(max-width: 1200px)">
+                            <img class="d-block w-100" src="build/img/Maquinaria_cintas.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class=" carousel-item ">
+                        <picture>
+                            <source srcset="build/img/Limpiadoras_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/Limpiadoras_mediana.avif" media="(max-width: 1200px)">
+                            <img class="d-block w-100" src="build/img/Limpiadoras.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <button type="button" class="carousel-control-prev"
+                    data-bs-target="#indicadores" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+
+                    <button type="button" class="carousel-control-next" 
+                    data-bs-target="#indicadores" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <main class="container-xl mt-5" data-aos="fade-up">
+        <h2 class="text-center titulo-index">Mejores aceites</h2>
+        <div class="row mt-5 d-flex ">
+            <div class="col-md-6 col-lg-6 my-4">
+                <h3 class="text-black text-center fs-4 fw-bold text-uppercase">Aceite de oliva Extra</h3>
+                <div class="row">
+                    <div class="col-4 ">
+                        <picture>
+                            <source srcset="build/img/aceite1_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/aceite1_mediana.avif" media="(max-width: 1200px)">
+                            <img class="img-fluid" src="build/img/aceite1.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class="col-8">
+                        <p class="text-justify">Es un aceite que se caracteriza por su sabor robusto y picante al final.</p>
+                        <p class="fw-black fs-3">8,17 L/€</p>
+                        <a class="bg-black d-block text-center p-2 text-uppercase fw-black btn-escalados" href="tienda.html">Ir a tienda</a>
+                    </div>
+                </div>
+            </div><!-- Acaba -->
+    
+            <div class="col-md-6 col-lg-6 my-4">
+                <h3 class="text-black fs-4 text-center fw-bold text-uppercase">Aceite de Oliva Virgen</h3>
+                <div class="row">
+                    <div class="col-4 ">
+                        <picture>
+                            <source srcset="build/img/aceite2_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/aceite2_mediana.avif" media="(max-width: 1200px)">
+                            <img class="img-fluid" src="build/img/aceite2.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class="col-8">
+                        <p class="text-justify">Es un aceite que se caracteriza por su sabor robusto y picante al final.</p>
+                        <p class="fw-black fs-3">7,45 L/€</p>
+                        <a class="bg-black d-block text-center p-2 text-uppercase fw-black btn-escalados" href="tienda.html">Ir a tienda</a>
+                    </div>
+                </div>
+            </div><!-- Acaba -->
+    
+            <div class="col-md-6 col-lg-6 my-4">
+                <h3 class="text-black fs-4 text-center fw-bold text-uppercase">Aceite de Oliva Refinado</h3>
+                <div class="row">
+                    <div class="col-4 ">
+                        <picture>
+                            <source srcset="build/img/aceite3_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/aceite3_mediana.avif" media="(max-width: 1200px)">
+                            <img class="img-fluid" src="build/img/aceite3.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class="col-8">
+                        <p class="text-justify">Es un aceite que se caracteriza por su sabor robusto y picante al final.</p>
+                        <p class="fw-black fs-3">$7,80 L/€</p>
+                        <a class="bg-black d-block text-center p-2 text-uppercase fw-black btn-escalados" href="tienda.html">Ir a tienda</a>
+                    </div>
+                </div>
+            </div><!-- Acaba -->
+    
+            <div class="col-md-6 col-lg-6 my-4">
+                <h3 class="text-black fs-4 text-center fw-bold text-uppercase">Aceite de oliva</h3>
+                <div class="row">
+                    <div class="col-4 ">
+                        <picture>
+                            <source srcset="build/img/aceite4_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/aceite4_mediana.avif" media="(max-width: 1200px)">
+                            <img class="img-fluid" src="build/img/aceite4.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class="col-8">
+                        <p class="text-justify">Es un aceite que se caracteriza por su sabor robusto y picante al final.</p>
+                        <p class="fw-black fs-3">8,02 L/€</p>
+                        <a class="bg-black d-block text-center p-2 text-uppercase fw-black btn-escalados" href="tienda.html">Ir a tienda</a>
+                    </div>
+                </div>
+            </div><!-- Acaba -->
+
+            <div class="col-md-6 col-lg-6 my-4">
+                <h3 class="text-black fs-4 text-center fw-bold text-uppercase">Aceite de orujo de oliva</h3>
+                <div class="row">
+                    <div class="col-4 ">
+                        <picture>
+                            <source srcset="build/img/aceite5_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/aceite5_mediana.avif" media="(max-width: 1200px)">
+                            <img class="img-fluid" src="build/img/aceite5.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class="col-8">
+                        <p class="text-justify">Es un aceite que se caracteriza por su sabor robusto y picante al final.</p>
+                        <p class="fw-black fs-3">8,52 L/€</p>
+                        <a class="bg-black d-block text-center p-2 text-uppercase fw-black btn-escalados" href="tienda.html">Ir a tienda</a>
+                    </div>
+                </div>
+            </div><!-- Acaba -->
+
+            <div class="col-md-6 col-lg-6 my-4">
+                <h3 class="text-black fs-4 text-center fw-bold text-uppercase">Aceite de oliva frutal</h3>
+                <div class="row">
+                    <div class="col-4 ">
+                        <picture>
+                            <source srcset="build/img/aceite6_pequeña.avif" media="(max-width: 600px)">
+                            <source srcset="build/img/aceite6_mediana.avif" media="(max-width: 1200px)">
+                            <img class="img-fluid" src="build/img/aceite6.jpg" alt="Descripción de la imagen">
+                        </picture>
+                    </div>
+                    <div class="col-8">
+                        <p class="text-justify">Es un aceite que se caracteriza por su sabor robusto y picante al final.</p>
+                        <p class="fw-black fs-3">8,30 L/€</p>
+                        <a class="bg-black d-block text-center p-2 text-uppercase fw-black btn-escalados" href="tienda.html">Ir a tienda</a>
+                    </div>
+                </div>
+            </div><!-- Acaba -->
+    
+        </div>
+    </main>
+    
+
+    <section class="cursos" data-aos="fade-right">
+        <div class="container-xl ">
+            <div class="row justify-content-md-end">
+                <div class="col-md-6">
+                    <h3 class="text-center">Aprende a como se fabrica nuestro aceite</h3>
+                    <p class="text-white mt-3 fs-5 text-justify">Nuestro aceite es hecho por trabajadores con mucha experiencia dentro del sector, nuestra idea es hacer que nuestro cliente disfrute y quede satisfecho</p>
+
+                    <a class="bg-primary text-white py-2 px-5 mt-2 fw-black text-uppercase btn-escalados" href="video.html">Mas información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-xl mt-5" data-aos="zoom-in">
+        <h2 class="text-center">Reseñas</h2>
+        <div class="row mt-5">
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card ">
+                    <picture>
+                        <source srcset="build/img/anonimo_pequeña.avif" media="(max-width: 600px)">
+                        <source srcset="build/img/anonimo_mediana.avif" media="(max-width: 1200px)">
+                        <img class="card-img-top" src="build/img/anonimo.jpg" alt="Descripción de la imagen">
+                    </picture>
+                    
+                    <div class="card-body">
+                        <h3 class="text-black fw-normal fs-4">Antonio Nicolas Jimenez Aranda</h3>
+                        <p class="text-primary">10 de febrero de 2023</p>
+                        <p>Un buen trato con las personas, recomendable 100%.</p>
+                        
+                    </div>
+                </div>
+            </div><!-- col -->
+
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card ">
+                    <picture>
+                        <source srcset="build/img/anonimo_pequeña.avif" media="(max-width: 600px)">
+                        <source srcset="build/img/anonimo_mediana.avif" media="(max-width: 1200px)">
+                        <img class="card-img-top" src="build/img/anonimo.jpg" alt="Descripción de la imagen">
+                    </picture>
+                    
+                    <div class="card-body">
+                        <h3 class="text-black fw-normal fs-4">Jose Luis Perez Aguayo</h3>
+                        <p class="text-primary">15 de ocutbre de 2021</p>
+                        <p>Ha sido una buena experiencia, tiene buenos tecnicos que detallan y se ve que tienen muchas ganas de satisfacer a los clientes.</p>
+                        
+                    </div>
+                </div>
+            </div><!-- col -->
+
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card ">
+                    <picture>
+                        <source srcset="build/img/anonimo_pequeña.avif" media="(max-width: 600px)">
+                        <source srcset="build/img/anonimo_mediana.avif" media="(max-width: 1200px)">
+                        <img class="card-img-top" src="build/img/anonimo.jpg" alt="Descripción de la imagen">
+                    </picture>
+
+                    
+                    <div class="card-body">
+                        <h3 class="text-black fw-normal fs-4">Alberto Marin Atienza</h3>
+                        <p class="text-primary">3 de agosto de 2024</p>
+                        <p>Muy cuidado y limpia la almazara, se ve que unas de las preocupaciones es que el producto sea de la mayor calidad y sea lo mejor para el bienestar del cliente.</p>
+                        
+                    </div>
+                </div>
+            </div><!-- col -->
+
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card ">
+                    <picture>
+                        <source srcset="build/img/anonimo_pequeña.avif" media="(max-width: 600px)">
+                        <source srcset="build/img/anonimo_mediana.avif" media="(max-width: 1200px)">
+                        <img class="card-img-top" src="build/img/anonimo.jpg" alt="Descripción de la imagen">
+                    </picture>
+
+                    
+                    <div class="card-body">
+                        <h3 class="text-black fw-normal fs-4">Jose Carlos Lozano Jimenez</h3>
+                        <p class="text-primary">30 de Enero de 2025</p>
+                        <p>Los mejores precios del mercado, comparando precio y calidad, lo mejor que puedes encontrar en el mercado.</p>
+                        
+                    </div>
+                </div>
+            </div><!-- col -->
+            <a class="btn btn-primary d-block text-white text-uppercase fs-6 mt-4 btn-escalados" href="entrada.html">Leer mas reseñas</a>
+        </div>
+    </section>
+
+    <footer class="bg-secondary mt-5 py-5">
+        <div class="container-xl d-md-flex justify-content-md-between">
+            <nav class="d-flex flex-column align-items-center flex-md-row">
+                <a class="text-white fs-4 me-md-2 btn-escalados" href="index.html">Inicio</a>
+                <a class="text-white fs-4 me-md-2 btn-escalados" href="nosotros.html">Nosotros</a>
+                <a class="text-white fs-4 me-md-2 btn-escalados" href="blog.html">Instalaciones</a>
+                <a class="text-white fs-4 me-md-2 btn-escalados" href="tienda.html">Tienda</a>
+            </nav>
+            <div>
+                <a class="telefono fs-5 fw-bold contenedor btn-escalados" href="tel:647890623">+34 647 89 06 23</a>
+                <div class="d-flex cont2 mt-4">
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="white" class="bi redes bi-instagram" viewBox="0 0 16 16">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                        </svg>
+                    </a>
+                    
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="white" class="bi redes bi-facebook" viewBox="0 0 16 16">
+                            <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                        </svg>
+                    </a>
+                    
+                    <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="white" class="bi redes bi-twitter-x" viewBox="0 0 16 16">
+                            <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+                        </svg>
+                    </a>
+                    
+                    <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="white" class="bi redes bi-tiktok" viewBox="0 0 16 16">
+                            <path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <p class="text-white bg-warning text-center fs-4 m-0">Todos los derechos Reservados. &copy;2025</p>
+    <script src="js/imagenes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({
+    duration: 1500
+    });
+</script>
+    
+</body>
+</html>

@@ -1,0 +1,20 @@
+@use '../base/mixins' as m;
+
+.cursos{
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    @include m.background-image('../img/tractores.jpg');
+}
+
+.notavif.notwebp .cursos {
+    @include m.background-image ('../img/tractores.jpg');
+}
+
+.webp .cursos {
+    @include m.background-image ('../img/tractores.webp');
+}
+
+.avif .cursos {
+    @include m.background-image ('../img/tractores.avif');
+    background-position: center 30%;
+}

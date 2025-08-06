@@ -1,0 +1,11 @@
+@use '../custom' as *;
+@use '../base/mixins' as m;
+
+.ContenedorMas{
+    overflow-x: hidden;
+}
+
+.video{
+    border-radius: 2rem;
+    overflow-x: hidden;
+}

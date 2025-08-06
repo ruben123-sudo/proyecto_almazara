@@ -1,0 +1,38 @@
+@use '../custom' as *;
+@use '../base/mixins' as m;
+@use '../base/animaciones' as *;
+
+
+.header{
+    background-color: $verde;
+}
+
+.navegacion {
+    position: relative;
+    z-index: 1;
+    a{
+    &:hover{
+        background-color: $negro;
+        color: $blanco;
+    }
+}
+}
+.titulo{
+    margin-top: 7rem;
+    
+    &-tienda{
+    margin-top: 12rem;
+    }
+    &-index{
+        @include media-breakpoint-down(md){
+            margin-top: 12rem;
+        }
+    }
+    &-producto{
+        margin-top: 12rem;
+    }
+
+}
+.titulo-producto-compra{
+    margin-top: 15rem;
+}

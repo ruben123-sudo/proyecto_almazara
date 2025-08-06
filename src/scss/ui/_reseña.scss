@@ -1,0 +1,6 @@
+@use '../custom' as *;
+@use '../base/mixins' as m;
+
+.reseña{
+    max-width: 35rem;
+}
